@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite the paper as below."
+title: "EBCA: an Evolutionarily Bounded Cognitive Architecture for generative agents"
+abstract: "A runnable implementation of the four constraints in 'Constraints as Mind': non-linguistic priming, an epistemic firewall with bilateral ambiguity, prediction-error gating, and runtime cognitive quarantine with a blind autobiographical encoder."
+authors:
+  - family-names: Ma
+    given-names: Wangzhexian
+    affiliation: "School of Politics and Public Administration, Southwest University of Political Science and Law, Chongqing 401120, China"
+    orcid: "https://orcid.org/0009-0001-3713-7698"
+version: 0.1.0
+date-released: 2026-12-01
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/2483256/ebca-lab"

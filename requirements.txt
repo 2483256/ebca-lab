@@ -1,0 +1,6 @@
+# 本程序没有任何第三方依赖，只用 Python 标准库。
+# 需要 Python 3.9 或更高版本。
+#
+#   python server.py
+#
+# 服务端只监听 127.0.0.1，不需要安装 Flask / requests / python-docx 之类的东西。
