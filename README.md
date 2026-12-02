@@ -1,7 +1,10 @@
 # EBCA — an Evolutionarily Bounded Cognitive Architecture you can talk to
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737790.svg)](https://doi.org/10.5281/zenodo.24737790)
+
 A runnable version of the architecture proposed in *"Constraints as Mind: A Triadic Model of Mind and an
-Evolutionarily Bounded Cognitive Architecture for Generative Agents"*.
+Evolutionarily Bounded Cognitive Architecture for Generative Agents"* (preprint:
+[10.5281/zenodo.24737790](https://doi.org/10.5281/zenodo.24737790)).
 
 Most "personality" agents are a system prompt. This one is a pipeline. Every turn actually runs:
 
@@ -200,6 +203,6 @@ What that means in practice:
 If you use this in academic work, please cite the paper:
 
 > Ma, W. (2026). *Constraints as Mind: A Triadic Model of Mind and an Evolutionarily Bounded
-> Cognitive Architecture for Generative Agents.* Manuscript.
+> Cognitive Architecture for Generative Agents.* Preprint. https://doi.org/10.5281/zenodo.24737790
 
 中文：本工程仅授权学术使用，需署名；**不得发布改编版本，不得商用**。私下为自己的实验修改（例如把提示词译成别的语言）不受限制，但公开分发修改版不行。其他用途请与作者联系。
