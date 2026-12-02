@@ -11,6 +11,8 @@ version: 0.1.0
 date-released: 2026-12-01
 license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/2483256/ebca-lab"
+doi: "10.5281/zenodo.24738496"
+url: "https://doi.org/10.5281/zenodo.24738496"
 preferred-citation:
   type: article
   title: "Constraints as Mind: A Triadic Model of Mind and an Evolutionarily Bounded Cognitive Architecture for Generative Agents"

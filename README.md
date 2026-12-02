@@ -1,10 +1,12 @@
 # EBCA — an Evolutionarily Bounded Cognitive Architecture you can talk to
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737790.svg)](https://doi.org/10.5281/zenodo.24737790)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24738496.svg)](https://doi.org/10.5281/zenodo.24738496)
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737790.svg)](https://doi.org/10.5281/zenodo.24737790)
 
 A runnable version of the architecture proposed in *"Constraints as Mind: A Triadic Model of Mind and an
 Evolutionarily Bounded Cognitive Architecture for Generative Agents"* (preprint:
-[10.5281/zenodo.24737790](https://doi.org/10.5281/zenodo.24737790)).
+[10.5281/zenodo.24737790](https://doi.org/10.5281/zenodo.24737790)). This release is archived as
+v0.1.0 at [10.5281/zenodo.24738496](https://doi.org/10.5281/zenodo.24738496).
 
 Most "personality" agents are a system prompt. This one is a pipeline. Every turn actually runs:
 
@@ -200,7 +202,11 @@ What that means in practice:
 - **For anything else** — adaptation, a commercial deployment, or collaboration — write to the author:
   mwzx17716901001@qq.com
 
-If you use this in academic work, please cite the paper:
+If you use this in academic work, please cite both — the software and the paper it implements:
+
+> Ma, W. (2026). *ebca-lab: a runnable Evolutionarily Bounded Cognitive Architecture (EBCA) for
+> generative agents* (Version 0.1.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.24738496
 
 > Ma, W. (2026). *Constraints as Mind: A Triadic Model of Mind and an Evolutionarily Bounded
 > Cognitive Architecture for Generative Agents.* Preprint. https://doi.org/10.5281/zenodo.24737790
